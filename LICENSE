@@ -1,0 +1,8 @@
+Apache License
+Version 2.0, January 2004
+http://www.apache.org/licenses/
+
+Code in this repository (`scripts/`, `app/`) is licensed under the Apache License, Version 2.0.
+Sample drawings, DXF/DWG outputs, previews, and metadata under `samples/` are licensed under
+Creative Commons Attribution 4.0 International (CC-BY-4.0):
+https://creativecommons.org/licenses/by/4.0/
